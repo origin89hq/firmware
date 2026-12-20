@@ -43,7 +43,7 @@ devkit = []
 [dependencies]
 # The part. `unstable` is what carries UART flow control, the watchdogs, the
 # true random source and the register block the download window writes.
-esp-hal = { version = "=1.2.2", features = ["esp32c6", "unstable"] }
+esp-hal = { version = "=1.2.3", features = ["esp32c6", "unstable"] }
 # The scheduler the radio will need and the executor the link runs on.
 esp-rtos = { version = "=0.4.0", features = ["esp32c6", "embassy", "esp-radio", "esp-alloc"] }
 # The application descriptor the ROM bootloader reads before it runs anything,
